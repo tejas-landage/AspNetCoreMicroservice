@@ -1,0 +1,50 @@
+# OS
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# IDE / tooling
+.vs/
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+.idea/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+.cursor/
+
+# .NET build outputs
+**/bin/
+**/obj/
+**/out/
+*.cache
+project.lock.json
+artifacts/
+
+# Node (root + frontend)
+node_modules/
+npm-debug.log*
+yarn-error.log*
+package-lock.json.bak
+
+# Angular
+frontend/.angular/
+frontend/dist/
+
+# Logs & temp
+*.log
+*.tmp
+*.temp
+debug.log
+
+# Secrets (never commit)
+*.pfx
+*.key
+appsettings.*.local.json
+secrets.json
+.env
+.env.*
